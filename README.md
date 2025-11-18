@@ -12,13 +12,12 @@ This Bash script automates running **Emu** on multiple FASTQ files and generates
 2. Update the following paths in the script to match your system:
    - `EMU_DB_DIR` → path to your Emu database folder
    - Conda/Mamba environment activation lines → path to your Conda/Mamba install and environment name
-3. Make the script executable:
+3. Make the script executable and then run the code:
 ```bash
 chmod +x run_emu.sh
 
-Running the Script
 ./run_emu.sh
-
+```
 
 ### The script will process all FASTQ files in the specified folder.
 Output files (relative abundances, read assignments, combined tables) will be saved in the emu_output folder.
